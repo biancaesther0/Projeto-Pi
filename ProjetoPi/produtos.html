@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Produtos - Sistema de Estoque</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/produtos.css">
+</head>
+<body>
+  <div class="app" id="app">
+    <aside class="sidebar">
+      <button class="menu-toggle" id="menuToggle" aria-label="Recolher menu">
+        <span class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+
+      <div class="brand">
+        <span class="brand-text">LOGO</span>
+      </div>
+
+      <nav class="nav">
+        <a href="index.html">
+          <span class="icon">🏠</span>
+          <span class="label">Dashboard</span>
+        </a>
+
+        <a href="produtos.html" class="active">
+          <span class="icon">📦</span>
+          <span class="label">Produtos</span>
+        </a>
+
+        <a href="entrada.html">
+          <span class="icon">⬇️</span>
+          <span class="label">Entrada</span>
+        </a>
+
+        <a href="saida.html">
+          <span class="icon">⬆️</span>
+          <span class="label">Saída</span>
+        </a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="title">
+          <h1>Produtos</h1>
+          <p>Consulte, filtre e gerencie os produtos cadastrados no estoque.</p>
+        </div>
+
+        <div class="logo-pill">LOGO</div>
+      </header>
+
+      <section class="products-panel">
+        <div class="products-toolbar">
+          <div class="search-area">
+            <input
+              type="text"
+              id="searchInput"
+              placeholder="Filtrar por código ou nome"
+            >
+            <button type="button" class="toolbar-btn red" id="searchBtn">Filtrar</button>
+          </div>
+
+          <div class="toolbar-actions">
+            <button type="button" class="toolbar-btn" id="lowStockBtn">Só estoque baixo</button>
+            <button type="button" class="toolbar-btn light" id="clearFilterBtn">Limpar filtro</button>
+            <a href="entrada.html" class="toolbar-btn red link-btn">Criar produto</a>
+          </div>
+        </div>
+
+        <div class="table-wrapper">
+          <table class="products-table">
+            <thead>
+              <tr>
+                <th>Código</th>
+                <th>Nome</th>
+                <th>Estoque Atual</th>
+                <th>Validade</th>
+                <th>Ações</th>
+              </tr>
+            </thead>
+
+            <tbody id="productsTableBody">
+              <tr data-low-stock="true">
+                <td>00001</td>
+                <td>Extintor PQS 6kg</td>
+                <td>2</td>
+                <td>12/11/2026</td>
+                <td>
+                  <div class="table-actions">
+                    <button class="table-btn view">Visualizar</button>
+                    <button class="table-btn edit">Editar</button>
+                    <button class="table-btn delete">Excluir</button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr data-low-stock="false">
+                <td>00002</td>
+                <td>Mangueira 20m</td>
+                <td>15</td>
+                <td>—</td>
+                <td>
+                  <div class="table-actions">
+                    <button class="table-btn view">Visualizar</button>
+                    <button class="table-btn edit">Editar</button>
+                    <button class="table-btn delete">Excluir</button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr data-low-stock="false">
+                <td>00003</td>
+                <td>Suporte de Extintor</td>
+                <td>18</td>
+                <td>—</td>
+                <td>
+                  <div class="table-actions">
+                    <button class="table-btn view">Visualizar</button>
+                    <button class="table-btn edit">Editar</button>
+                    <button class="table-btn delete">Excluir</button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr data-low-stock="true">
+                <td>00018</td>
+                <td>Placa Saída</td>
+                <td>4</td>
+                <td>—</td>
+                <td>
+                  <div class="table-actions">
+                    <button class="table-btn view">Visualizar</button>
+                    <button class="table-btn edit">Editar</button>
+                    <button class="table-btn delete">Excluir</button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr data-low-stock="false">
+                <td>00025</td>
+                <td>Chave Storz</td>
+                <td>9</td>
+                <td>—</td>
+                <td>
+                  <div class="table-actions">
+                    <button class="table-btn view">Visualizar</button>
+                    <button class="table-btn edit">Editar</button>
+                    <button class="table-btn delete">Excluir</button>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="result-text">
+          Resultado: <span id="resultCount">5</span> produto(s)
+        </p>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/produtos.js"></script>
+</body>
+</html>

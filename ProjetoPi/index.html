@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sistema de Estoque - Dashboard</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app" id="app">
+    <aside class="sidebar">
+      <button class="menu-toggle" id="menuToggle" aria-label="Recolher menu">
+        <span class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+
+      <div class="brand">
+        <span class="brand-text">LOGO</span>
+      </div>
+
+      <nav class="nav">
+        <a href="index.html" class="active">
+          <span class="icon">🏠</span>
+          <span class="label">Dashboard</span>
+        </a>
+
+        <a href="produtos.html">
+          <span class="icon">📦</span>
+          <span class="label">Produtos</span>
+        </a>
+
+        <a href="entrada.html">
+          <span class="icon">⬇️</span>
+          <span class="label">Entrada</span>
+        </a>
+
+        <a href="saida.html">
+          <span class="icon">⬆️</span>
+          <span class="label">Saída</span>
+        </a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="title">
+          <h1>Dashboard do Estoque</h1>
+          <p>Controle rápido dos equipamentos contra incêndio.</p>
+        </div>
+
+        <div class="logo-pill">LOGO</div>
+      </header>
+
+      <section class="cards">
+        <article class="card alert">
+          <div class="card-header">
+            <h2>Produtos com estoque baixo</h2>
+            <div class="badge">!</div>
+          </div>
+          <strong>2</strong>
+          <small>Itens que precisam de atenção imediata.</small>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h2>Quantidade de produtos</h2>
+            <div class="badge">📦</div>
+          </div>
+          <strong>128</strong>
+          <small>Total de produtos cadastrados no sistema.</small>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h2>Entradas hoje</h2>
+            <div class="badge">↓</div>
+          </div>
+          <strong>7</strong>
+          <small>Movimentações de entrada registradas hoje.</small>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h2>Saídas hoje</h2>
+            <div class="badge">↑</div>
+          </div>
+          <strong>4</strong>
+          <small>Movimentações de saída registradas hoje.</small>
+        </article>
+      </section>
+
+      <section class="content-grid">
+        <article class="panel">
+          <h3>Itens com baixo estoque</h3>
+
+          <div class="low-stock-list">
+            <div class="item-row">
+              <div>
+                <div class="name">Extintor PQS 6kg</div>
+                <span class="code">Código: 00001</span>
+              </div>
+              <div class="stock-warning">2 unidades</div>
+            </div>
+
+            <div class="item-row">
+              <div>
+                <div class="name">Placa Saída</div>
+                <span class="code">Código: 00018</span>
+              </div>
+              <div class="stock-warning">4 unidades</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel">
+          <h3>Ações rápidas</h3>
+
+          <div class="actions">
+            <button class="action-btn red" onclick="window.location.href='entrada.html'">
+              Cadastrar produto
+            </button>
+
+            <button class="action-btn" onclick="window.location.href='entrada.html'">
+              Registrar entrada
+            </button>
+
+            <button class="action-btn light" onclick="window.location.href='saida.html'">
+              Registrar saída
+            </button>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

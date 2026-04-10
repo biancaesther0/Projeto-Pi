@@ -1,0 +1,172 @@
+.products-panel {
+  background: var(--branco);
+  border-radius: var(--radius-lg);
+  padding: 22px;
+  box-shadow: var(--sombra);
+  border: 1px solid rgba(89, 85, 77, 0.1);
+}
+
+.products-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.search-area {
+  display: flex;
+  gap: 12px;
+  flex: 1;
+  min-width: 280px;
+}
+
+.search-area input {
+  flex: 1;
+  min-height: 50px;
+  border: 1px solid rgba(89, 85, 77, 0.18);
+  border-radius: 14px;
+  padding: 0 16px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  background: #faf8f4;
+  outline: none;
+}
+
+.search-area input:focus {
+  border-color: var(--vermelho);
+}
+
+.toolbar-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.toolbar-btn {
+  border: none;
+  background: var(--preto);
+  color: white;
+  padding: 14px 18px;
+  border-radius: 14px;
+  font-family: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.toolbar-btn.red {
+  background: var(--vermelho);
+}
+
+.toolbar-btn.light {
+  background: var(--cinza-claro);
+  color: var(--preto);
+}
+
+.link-btn {
+  text-decoration: none;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  border-radius: 18px;
+  border: 1px solid rgba(89, 85, 77, 0.12);
+}
+
+.products-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 780px;
+  background: white;
+}
+
+.products-table thead {
+  background: #f5f1e8;
+}
+
+.products-table th,
+.products-table td {
+  padding: 18px 16px;
+  text-align: left;
+  border-bottom: 1px solid rgba(89, 85, 77, 0.08);
+}
+
+.products-table th {
+  color: var(--cinza-escuro);
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.products-table td {
+  font-size: 0.95rem;
+}
+
+.products-table tbody tr:hover {
+  background: #fcfbf8;
+}
+
+.table-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.table-btn {
+  border: none;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-family: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.table-btn.view {
+  background: #ece8dd;
+  color: var(--preto);
+}
+
+.table-btn.edit {
+  background: rgba(166, 3, 3, 0.1);
+  color: var(--vermelho);
+}
+
+.table-btn.delete {
+  background: #2f2723;
+  color: white;
+}
+
+.result-text {
+  margin-top: 16px;
+  color: var(--cinza-escuro);
+  font-weight: 500;
+}
+
+.hidden-row {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .products-panel {
+    padding: 16px;
+  }
+
+  .search-area {
+    min-width: 100%;
+    flex-direction: column;
+  }
+
+  .toolbar-actions {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .toolbar-btn,
+  .link-btn {
+    width: 100%;
+  }
+}

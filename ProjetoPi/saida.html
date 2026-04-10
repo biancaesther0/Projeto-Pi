@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saída - Sistema de Estoque</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/saida.css">
+</head>
+<body>
+  <div class="app" id="app">
+    <aside class="sidebar">
+      <button class="menu-toggle" id="menuToggle" aria-label="Recolher menu">
+        <span class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+
+      <div class="brand">
+        <span class="brand-text">LOGO</span>
+      </div>
+
+      <nav class="nav">
+        <a href="index.html">
+          <span class="icon">🏠</span>
+          <span class="label">Dashboard</span>
+        </a>
+
+        <a href="produtos.html">
+          <span class="icon">📦</span>
+          <span class="label">Produtos</span>
+        </a>
+
+        <a href="entrada.html">
+          <span class="icon">⬇️</span>
+          <span class="label">Entrada</span>
+        </a>
+
+        <a href="saida.html" class="active">
+          <span class="icon">⬆️</span>
+          <span class="label">Saída</span>
+        </a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="title">
+          <h1>Criar ou Editar Saída</h1>
+          <p>Registre a retirada de itens do estoque com controle de data e quantidade.</p>
+        </div>
+
+        <div class="logo-pill">LOGO</div>
+      </header>
+
+      <section class="form-panel">
+        <form class="saida-form" id="saidaForm">
+          <div class="form-group full">
+            <label for="produtoSaida">Produto</label>
+            <input
+              type="text"
+              id="produtoSaida"
+              name="produtoSaida"
+              placeholder="Digite o nome ou código do produto"
+              required
+            >
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="quantidadeSaida">Quantidade</label>
+
+              <div class="quantity-box">
+                <button type="button" class="qty-btn" id="decreaseBtn">−</button>
+
+                <input
+                  type="number"
+                  id="quantidadeSaida"
+                  name="quantidadeSaida"
+                  min="1"
+                  value="1"
+                  required
+                >
+
+                <button type="button" class="qty-btn" id="increaseBtn">+</button>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="dataHoraSaida">Data e hora</label>
+              <input
+                type="text"
+                id="dataHoraSaida"
+                name="dataHoraSaida"
+                readonly
+              >
+            </div>
+          </div>
+
+          <div class="form-group full">
+            <label for="observacoesSaida">Observações</label>
+            <textarea
+              id="observacoesSaida"
+              name="observacoesSaida"
+              rows="6"
+              placeholder="Digite observações sobre a saída"
+            ></textarea>
+          </div>
+
+          <div class="form-actions">
+            <a href="produtos.html" class="action-link cancel">Cancelar</a>
+            <button type="submit" class="save-btn">Salvar saída</button>
+          </div>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/saida.js"></script>
+</body>
+</html>

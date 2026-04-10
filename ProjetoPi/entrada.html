@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Entrada - Sistema de Estoque</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/entrada.css">
+</head>
+<body>
+  <div class="app" id="app">
+    <aside class="sidebar">
+      <button class="menu-toggle" id="menuToggle" aria-label="Recolher menu">
+        <span class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+
+      <div class="brand">
+        <span class="brand-text">LOGO</span>
+      </div>
+
+      <nav class="nav">
+        <a href="index.html">
+          <span class="icon">🏠</span>
+          <span class="label">Dashboard</span>
+        </a>
+
+        <a href="produtos.html">
+          <span class="icon">📦</span>
+          <span class="label">Produtos</span>
+        </a>
+
+        <a href="entrada.html" class="active">
+          <span class="icon">⬇️</span>
+          <span class="label">Entrada</span>
+        </a>
+
+        <a href="saida.html">
+          <span class="icon">⬆️</span>
+          <span class="label">Saída</span>
+        </a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="title">
+          <h1>Criar ou Editar Produto</h1>
+          <p>Cadastre novos itens e atualize os dados do estoque.</p>
+        </div>
+
+        <div class="logo-pill">LOGO</div>
+      </header>
+
+      <section class="form-panel">
+        <form class="product-form" id="productForm">
+          <div class="form-group full">
+            <label for="nomeProduto">Nome do produto</label>
+            <input
+              type="text"
+              id="nomeProduto"
+              name="nomeProduto"
+              placeholder="Digite o nome do produto"
+              required
+            >
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="codigoProduto">Código</label>
+              <div class="input-with-button">
+                <input
+                  type="text"
+                  id="codigoProduto"
+                  name="codigoProduto"
+                  placeholder="Ex: 00001"
+                  readonly
+                >
+                <button type="button" class="mini-btn" id="generateCodeBtn">Gerar</button>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="estoqueAtual">Estoque atual</label>
+              <input
+                type="number"
+                id="estoqueAtual"
+                name="estoqueAtual"
+                placeholder="Digite a quantidade"
+                min="0"
+                required
+              >
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="validadeProduto">Validade (opcional)</label>
+              <input
+                type="date"
+                id="validadeProduto"
+                name="validadeProduto"
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="estoqueMinimo">Estoque mínimo</label>
+              <input
+                type="number"
+                id="estoqueMinimo"
+                name="estoqueMinimo"
+                placeholder="Ex: 5"
+                min="0"
+                value="5"
+              >
+            </div>
+          </div>
+
+          <div class="form-group full">
+            <label for="observacoesProduto">Observações</label>
+            <textarea
+              id="observacoesProduto"
+              name="observacoesProduto"
+              placeholder="Digite observações sobre o produto"
+              rows="6"
+            ></textarea>
+          </div>
+
+          <div class="form-actions">
+            <a href="produtos.html" class="action-link cancel">Cancelar</a>
+            <button type="submit" class="save-btn">Salvar produto</button>
+          </div>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/entrada.js"></script>
+</body>
+</html>
